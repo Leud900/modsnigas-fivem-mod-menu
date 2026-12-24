@@ -1,0 +1,2 @@
+C:\Users\endym\AppData\Local\Temp\modsnigas-tools\w64devkit\bin\ar.exe qc lib\libimgui.a CMakeFiles/imgui.dir/third_party/imgui/imgui.cpp.obj CMakeFiles/imgui.dir/third_party/imgui/imgui_draw.cpp.obj CMakeFiles/imgui.dir/third_party/imgui/imgui_tables.cpp.obj CMakeFiles/imgui.dir/third_party/imgui/imgui_widgets.cpp.obj CMakeFiles/imgui.dir/third_party/imgui/backends/imgui_impl_win32.cpp.obj CMakeFiles/imgui.dir/third_party/imgui/backends/imgui_impl_dx11.cpp.obj
+C:\Users\endym\AppData\Local\Temp\modsnigas-tools\w64devkit\bin\ranlib.exe lib\libimgui.a

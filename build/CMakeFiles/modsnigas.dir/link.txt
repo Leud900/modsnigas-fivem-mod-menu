@@ -1,0 +1,3 @@
+C:\Users\endym\AppData\Local\Temp\modsnigas-tools\w64devkit\bin\cmake.exe -E rm -f CMakeFiles\modsnigas.dir/objects.a
+C:\Users\endym\AppData\Local\Temp\modsnigas-tools\w64devkit\bin\ar.exe qc CMakeFiles\modsnigas.dir/objects.a @CMakeFiles\modsnigas.dir\objects1.rsp
+C:\Users\endym\AppData\Local\Temp\modsnigas-tools\w64devkit\bin\c++.exe -O3 -DNDEBUG -mwindows -mwindows -municode -static -static-libgcc -static-libstdc++ -Wl,--whole-archive CMakeFiles\modsnigas.dir/objects.a -Wl,--no-whole-archive -o modsnigas.exe -Wl,--out-implib,lib\libmodsnigas.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\modsnigas.dir\linkLibs.rsp
